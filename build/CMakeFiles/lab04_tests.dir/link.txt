@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/lab04_tests.dir/test_main.cpp.o CMakeFiles/lab04_tests.dir/test_figures.cpp.o CMakeFiles/lab04_tests.dir/romb.cpp.o CMakeFiles/lab04_tests.dir/pentagon.cpp.o CMakeFiles/lab04_tests.dir/hexagon.cpp.o -o lab04_tests  lib/libgtest_main.a lib/libgtest.a
